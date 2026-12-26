@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#1f2937">
+<rect width="800" height="380" rx="16" fill="#f8fafc"/>
+<path d="M260 100L450 90" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 140L450 90" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 180L450 90" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 220L450 90" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 260L450 90" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M450 90L660 180" stroke="#1f5eff" stroke-width="2"/>
+<path d="M260 100L450 180" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 140L450 180" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 180L450 180" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 220L450 180" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 260L450 180" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M450 180L660 180" stroke="#1f5eff" stroke-width="2"/>
+<path d="M260 100L450 270" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 140L450 270" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 180L450 270" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 220L450 270" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M260 260L450 270" stroke="#1f5eff" stroke-opacity=".25" stroke-width="1.5"/>
+<path d="M450 270L660 180" stroke="#1f5eff" stroke-width="2"/>
+<rect x="60" y="80" width="38" height="38" rx="4" fill="rgb(167,167,167)" stroke="#cbd5e1"/>
+<rect x="100" y="80" width="38" height="38" rx="4" fill="rgb(101,101,101)" stroke="#cbd5e1"/>
+<rect x="140" y="80" width="38" height="38" rx="4" fill="rgb(211,211,211)" stroke="#cbd5e1"/>
+<rect x="180" y="80" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="220" y="80" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="60" y="120" width="38" height="38" rx="4" fill="rgb(145,145,145)" stroke="#cbd5e1"/>
+<rect x="100" y="120" width="38" height="38" rx="4" fill="rgb(233,233,233)" stroke="#cbd5e1"/>
+<rect x="140" y="120" width="38" height="38" rx="4" fill="rgb(101,101,101)" stroke="#cbd5e1"/>
+<rect x="180" y="120" width="38" height="38" rx="4" fill="rgb(211,211,211)" stroke="#cbd5e1"/>
+<rect x="220" y="120" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="60" y="160" width="38" height="38" rx="4" fill="rgb(233,233,233)" stroke="#cbd5e1"/>
+<rect x="100" y="160" width="38" height="38" rx="4" fill="rgb(145,145,145)" stroke="#cbd5e1"/>
+<rect x="140" y="160" width="38" height="38" rx="4" fill="rgb(79,79,79)" stroke="#cbd5e1"/>
+<rect x="180" y="160" width="38" height="38" rx="4" fill="rgb(101,101,101)" stroke="#cbd5e1"/>
+<rect x="220" y="160" width="38" height="38" rx="4" fill="rgb(189,189,189)" stroke="#cbd5e1"/>
+<rect x="60" y="200" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="100" y="200" width="38" height="38" rx="4" fill="rgb(145,145,145)" stroke="#cbd5e1"/>
+<rect x="140" y="200" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="180" y="200" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="220" y="200" width="38" height="38" rx="4" fill="rgb(101,101,101)" stroke="#cbd5e1"/>
+<rect x="60" y="240" width="38" height="38" rx="4" fill="rgb(255,255,255)" stroke="#cbd5e1"/>
+<rect x="100" y="240" width="38" height="38" rx="4" fill="rgb(211,211,211)" stroke="#cbd5e1"/>
+<rect x="140" y="240" width="38" height="38" rx="4" fill="rgb(145,145,145)" stroke="#cbd5e1"/>
+<rect x="180" y="240" width="38" height="38" rx="4" fill="rgb(123,123,123)" stroke="#cbd5e1"/>
+<rect x="220" y="240" width="38" height="38" rx="4" fill="rgb(123,123,123)" stroke="#cbd5e1"/>
+<circle cx="450" cy="90" r="26" fill="#1f5eff"/>
+<circle cx="450" cy="180" r="26" fill="#1f5eff"/>
+<circle cx="450" cy="270" r="26" fill="#1f5eff"/>
+<circle cx="660" cy="180" r="30" fill="#ffd43b"/>
+<text x="159" y="340">25 个像素</text>
+<text x="450" y="340">3 个神经元</text>
+<text x="660" y="340">1 个输出：奇数还是偶数</text>
+<text x="355" y="50" fill="#64748b">75 个权重 + 3 个偏置</text>
+<text x="590" y="50" fill="#64748b">3 个权重 + 1 个偏置</text>
+</svg>
