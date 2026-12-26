@@ -1,6 +1,7 @@
 """重做片中的对照实验。需要 numpy，先把 net.py 放在同一个文件夹。
 运行：python experiments.py            全部实验，几分钟
-     python experiments.py rules       只做一项：rules / loss / dot / weights / two"""
+     python experiments.py rules       只做一项：rules / loss / dot / weights / two
+     python experiments.py cell 14     片中的网络，灰点放在第 14 格（从 0 数到 24，先左右后上下）"""
 import random, sys
 import numpy as np
 import net
@@ -105,6 +106,11 @@ def two():
     h, right = f(W[0] @ TWOS.T + b[0][:, None]), output(nets, TWOS)[0] <= 0
     print(f'  最后的偏置 {c[0]:.2f}；答对 {right.sum()} 张，其中前两个神经元都输出 0 的 {(right & (h[:2] == 0).all(0)).sum()} 张')
 
+def cell(k):
+    left = ones_with_dot(train([8]), k)[0] * len(ONES)
+    print(f'  灰点放在第 {k} 格，{len(ONES)} 张 1 里还答对 {left:.0f} 张')
+
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['cell']: sys.exit(cell(int(sys.argv[2])))
     todo = dict(rules=rules, loss=loss, dot=dot, weights=weights, two=two)
     for name in sys.argv[1:] or todo: todo[name]()
