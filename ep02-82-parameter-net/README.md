@@ -1,6 +1,6 @@
-# 第 2 期｜神经网络里面到底是怎么工作的？
+# 第 2 期｜神经网络里面到底在算什么？
 
-[科技第一问 · The First Why](../README.md) 第 2 期配套代码 ｜ [YouTube 频道](https://www.youtube.com/channel/UCLMt1n5zacprfK4KmgwanIw)
+[科技第一问 · The First Why](../README.md) 第 2 期配套代码 ｜ [看视频](https://youtu.be/GjH9z7IKNnE) ｜ [YouTube 频道](https://www.youtube.com/channel/UCLMt1n5zacprfK4KmgwanIw)
 
 ![25 个像素，3 个神经元，1 个输出，一共 82 个参数](network.svg)
 
