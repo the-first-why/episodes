@@ -1,6 +1,6 @@
 # 第 5 期｜人类数字智慧的大厦，第一块砖是什么？
 
-[科技第一问 · The First Why](../README.md) 第 5 期配套代码 ｜ 视频即将上线 ｜ [YouTube 频道](https://www.youtube.com/channel/UCLMt1n5zacprfK4KmgwanIw)
+[科技第一问 · The First Why](../README.md) 第 5 期配套代码 ｜ [看视频](https://youtu.be/6W25nLXZplU) ｜ [YouTube 频道](https://www.youtube.com/channel/UCLMt1n5zacprfK4KmgwanIw)
 
 从一个 NAND gate 开始，搭出 NOT、AND、OR，搭出加法和处理器，再在上面玩俄罗斯方块。最后把[第 2 期](../ep02-82-parameter-net/)练出来的小网络，也翻成 NAND gate。
 
