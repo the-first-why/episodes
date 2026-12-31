@@ -1,0 +1,6 @@
+cpu.h
+rom.h
+play
+test_cpu
+__pycache__/
+*.gz
